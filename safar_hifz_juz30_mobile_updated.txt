@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#1477b9"><title>سفر حفظ جزء سی قرآن کریم</title>
+<style>
+:root{--gold:#ffca55;--green:#16b84b;--blue:#1479d0;--purple:#7938bd;--ink:#20304c}*{box-sizing:border-box}body{margin:0;font-family:Tahoma,"Arial",sans-serif;background:linear-gradient(160deg,#8fe5ff,#f8f3c9 52%,#9ee7a1);color:var(--ink);min-height:100vh}button,input{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1100px;margin:auto;padding:12px}.hero{border:5px solid #e8ad35;border-radius:22px;overflow:hidden;box-shadow:0 6px 0 #9c671c;position:relative;background:#fff}.hero img{display:block;width:100%;height:auto;min-height:120px;object-fit:cover}.hero{min-height:120px}.hero-title{position:absolute;top:3%;left:50%;transform:translateX(-50%);width:48%;text-align:center;color:#fff;text-shadow:0 3px 4px #542b0b;font-size:clamp(16px,3vw,34px);font-weight:900}.panel{background:#fffdf1ed;border:3px solid var(--gold);border-radius:20px;padding:14px;margin:14px 0;box-shadow:0 5px 0 #c28a2c}.row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:linear-gradient(135deg,#fff,#e4f7ff);border:2px solid #77c9ee;border-radius:14px;padding:10px;text-align:center;font-weight:bold}.stat b{display:block;font-size:24px;color:#0876bd}.progress{height:18px;border-radius:30px;background:#d7e5d7;overflow:hidden;border:2px solid #fff;box-shadow:0 1px 3px #789}.bar{height:100%;width:0;background:linear-gradient(90deg,#23bd4c,#a6f45b);transition:width .3s}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.surah{min-height:108px;border:3px solid #eab13b;border-radius:17px;background:linear-gradient(145deg,#fff8df,#f9c8f4);box-shadow:0 4px 0 #b77c21;padding:9px 5px;color:#252343;font-weight:900;position:relative}.surah .num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#7639c7;color:white;margin-left:4px}.surah .emoji{display:block;font-size:29px;margin:5px}.surah.done{background:linear-gradient(145deg,#eaffdd,#9ee7a3);border-color:#45bd53}.check{position:absolute;left:6px;bottom:5px;background:#10b94b;color:#fff;border-radius:50%;padding:2px 6px}.small{font-size:13px;color:#4e5d72}.btn{padding:12px 18px;border-radius:30px;background:linear-gradient(#2c9af2,#0758b9);color:white;font-weight:bold;box-shadow:0 4px 0 #06458b}.btn.green{background:linear-gradient(#49d86b,#078b36);box-shadow:0 4px 0 #08672c}.btn.purple{background:linear-gradient(#b05cff,#6b20bb);box-shadow:0 4px 0 #47117f}.hidden{display:none!important}.namebox{display:flex;gap:8px;flex-wrap:wrap}.namebox input{flex:1;min-width:140px;padding:12px;border:2px solid #80c9ed;border-radius:12px}.completed{line-height:2}.completed span{display:inline-block;background:#e1f9df;border:1px solid #66c86b;border-radius:20px;padding:2px 9px;margin:3px}.qbox{text-align:center}.qtype{color:#7b3db9;font-weight:bold}.ayah{font-family:"Times New Roman",serif;font-size:clamp(23px,4vw,34px);line-height:2.1;background:#fff8df;border:2px solid #e9bd57;border-radius:18px;padding:16px;margin:12px 0;color:#172c4a}.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.opt{padding:14px;border:2px solid #82c8e8;background:#f1fbff;border-radius:14px;min-height:58px;font-size:17px}.opt.correct{background:#d9ffdf;border-color:#24ae43}.opt.wrong{background:#ffe0e0;border-color:#d94a4a}.feedback{min-height:30px;font-weight:bold;margin:10px}.flower{position:fixed;top:-50px;z-index:20;font-size:28px;animation:fall 3.8s linear forwards;pointer-events:none}@keyframes fall{to{transform:translateY(115vh) rotate(600deg);opacity:.2}}.report{width:100%;border-collapse:collapse}.report td,.report th{border:1px solid #d5bd80;padding:7px;text-align:center}.footer{text-align:center;color:#79531b;font-weight:bold;padding:16px}.notice{background:#fff1cf;border:1px solid #e9ae42;border-radius:12px;padding:10px;color:#704b11;line-height:1.9}.loading{padding:25px;text-align:center;font-weight:bold}.pill{background:#e8f4ff;border-radius:18px;padding:6px 10px}
+@media(max-width:650px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(3,1fr)}.stat{font-size:12px;padding:7px}.stat b{font-size:20px}.hero-title{width:54%;font-size:16px}.options{grid-template-columns:1fr}.wrap{padding:7px}}
+</style></head><body><main class="wrap">
+<section id="welcome" class="panel"><div class="hero" style="min-height:110px;display:grid;place-items:center;background:linear-gradient(135deg,#62d7ff,#fff0a8 55%,#8fe6a2);"><div class="hero-title" style="position:static;transform:none;width:100%;padding:18px;color:#63320c;text-shadow:none;font-size:clamp(20px,5vw,32px);">🌸 سفر حفظ جزء سی قرآن کریم 🌸<br><small>از سوره نبأ تا سوره ناس</small></div></div><h2>🌸 به سفر قرآنی خوش آمدی!</h2><p>برای شروع، نام و نام خانوادگی‌ات را بنویس.</p><div class="namebox"><input id="first" placeholder="نام دانش‌آموز"><input id="last" placeholder="نام خانوادگی"><button class="btn green" id="start">ورود به بازی</button></div><p class="small">پیشرفت بازی روی همین دستگاه ذخیره می‌شود.</p></section>
+<section id="home" class="hidden"><div class="panel"><div class="row"><h2>🌼 سلام <span id="student"></span>!</h2><span class="pill">🏆 امتیاز کل: <b id="total">۰</b></span></div><div class="stats"><div class="stat">سوره‌های تکمیل‌شده<b id="doneCount">۰</b></div><div class="stat">سوره‌های باقی‌مانده<b id="leftCount">۳۷</b></div><div class="stat">درصد پیشرفت<b id="percent">۰٪</b></div></div><p>پیشرفت کلی</p><div class="progress"><div class="bar" id="bar"></div></div><p id="cheer" class="completed">✨ هر قدم کوچک تو، یک پیروزی بزرگ قرآنی است!</p></div><div class="panel"><div class="row"><h3>📚 سوره‌های جزء سی</h3><button class="btn purple" id="showReport">کارنامه و آمار</button></div><div id="surahGrid" class="grid"></div></div><div class="panel"><h3>🌟 سوره‌هایی که با موفقیت کامل کردی</h3><div id="completedNames" class="completed">هنوز سوره‌ای تکمیل نشده است. اولین سوره را شروع کن!</div></div></section>
+<section id="quiz" class="hidden"><div class="panel"><div class="row"><button class="btn" id="back">بازگشت به صفحه اصلی</button><span class="pill" id="qScore">امتیاز این سوره: ۰</span></div><h2 id="qTitle"></h2><div class="progress"><div class="bar" id="qBar"></div></div><p id="qCounter"></p><div class="qbox"><div class="qtype" id="qType"></div><div class="ayah" id="prompt"></div><div id="options" class="options"></div><div id="feedback" class="feedback"></div></div><p class="small">برای هر پاسخ درست ۱۰ امتیاز دریافت می‌کنی. تعداد پرسش‌ها برابر با تعداد آیات سوره به‌علاوه ۴ است. صوت آیات پخش نمی‌شود.</p></div></section>
+<section id="finish" class="hidden"><div class="panel" style="text-align:center"><h1>🌸 آفرین قهرمان قرآنی! 🌸</h1><div style="font-size:50px">🏆🌺🌼🌷✨</div><h2 id="finishText"></h2><p id="finishScore"></p><p>تو این سوره را با تلاش خودت کامل کردی!</p><button class="btn green" id="finishHome">بازگشت به صفحه اصلی</button></div></section>
+<section id="report" class="hidden"><div class="panel"><div class="row"><h2>📊 کارنامه قرآنی</h2><button class="btn" id="reportHome">بازگشت</button></div><p id="reportStudent"></p><p id="reportSummary"></p><table class="report"><thead><tr><th>شماره</th><th>سوره</th><th>وضعیت</th><th>امتیاز</th></tr></thead><tbody id="reportRows"></tbody></table><p class="footer">🏅 نشان افتخار سفر حفظ جزء سی<br>طراح: معتمدی</p></div></section>
+<div class="notice" id="notice">برای بارگذاری متن دقیق آیات، در اولین اجرا اتصال اینترنت لازم است. پس از دریافت، متن آیات روی همین دستگاه ذخیره می‌شود. اگر اتصال برقرار نشود، صفحه سفید نمی‌شود و پیام خطا و دکمه تلاش دوباره نمایش داده خواهد شد.</div><div class="footer">🌷 سفر حفظ جزء سی قرآن کریم | طراح: معتمدی 🌷</div></main>
+<script>
+'use strict';
+const names=['نبأ','نازعات','عبس','تکویر','انفطار','مطففین','انشقاق','بروج','طارق','اعلی','غاشیه','فجر','بلد','شمس','لیل','ضحی','شرح','تین','علق','قدر','بینه','زلزال','عادیات','قارعه','تکاثر','عصر','همزه','فیل','قریش','ماعون','کوثر','کافرون','نصر','مسد','اخلاص','فلق','ناس'];
+const emojis=['🌍','🌪️','👴','🌌','🌱','⚖️','🌈','⭐','✨','🕌','🦋','🌅','🕋','🌙','☀️','🌻','💖','🌳','📖','🌙','🕊️','🌋','🐎','⚖️','💰','⏳','🔥','🐘','🏠','🤲','💧','🌟','🏆','🌴','❤️','🌄','🛡️'];
+const $=id=>document.getElementById(id);let student='',allAyahs=[],bySurah={},current=null,questions=[],qi=0,score=0,locked=false;
+let state={scores:{},done:{},name:''};
+function loadState(){try{state=JSON.parse(localStorage.getItem('juz30_game_state')||'{}')}catch(e){state={}}state.scores=state.scores||{};state.done=state.done||{};}
+function save(){try{localStorage.setItem('juz30_game_state',JSON.stringify(state))}catch(e){}}
+function show(id){['welcome','home','quiz','finish','report'].forEach(x=>$(x).classList.toggle('hidden',x!==id));}
+function fmt(n){return new Intl.NumberFormat('fa-IR').format(n)}
+function totalScore(){return Object.values(state.scores).reduce((a,b)=>a+(Number(b)||0),0)}
+function renderHome(){let done=Object.keys(state.done).filter(k=>state.done[k]).length;$('student').textContent=student;$('total').textContent=fmt(totalScore());$('doneCount').textContent=fmt(done);$('leftCount').textContent=fmt(37-done);$('percent').textContent=fmt(Math.round(done/37*100))+'٪';$('bar').style.width=(done/37*100)+'%';$('cheer').textContent=done?`🌟 آفرین ${student}! تا اینجا ${fmt(done)} سوره را با موفقیت کامل کردی. ادامه بده، قهرمان قرآنی!`:'✨ هر قدم کوچک تو، یک پیروزی بزرگ قرآنی است!';$('surahGrid').innerHTML='';names.forEach((n,i)=>{let b=document.createElement('button');b.className='surah'+(state.done[i]?' done':'');b.innerHTML=`<span class="num">${fmt(i+1)}</span>${n}<span class="emoji">${emojis[i]}</span><span class="small">${state.done[i]?'تکمیل شد · '+fmt(state.scores[i]||0)+' امتیاز':'شروع بازی'}</span>${state.done[i]?'<span class="check">✓</span>':''}`;b.onclick=()=>openSurah(i);$('surahGrid').appendChild(b)});let list=names.map((n,i)=>state.done[i]?`<span>✓ سوره ${n} — ${fmt(state.scores[i]||0)} امتیاز</span>`:'').filter(Boolean).join('');
+$('completedNames').innerHTML=list?('🌷 آفرین '+student+'! این سوره‌ها را با موفقیت به پایان رساندی:<br>'+list+'<p><b>✨ هر سوره یک قدم زیبا در مسیر حفظ قرآن است؛ به تلاش درخشان خودت ادامه بده!</b></p>'):'هنوز سوره‌ای تکمیل نشده است. اولین سوره را شروع کن!';}
+async function getData(){let cached=null;try{cached=localStorage.getItem('juz30_ayah_data')}catch(e){}if(cached){try{let d=JSON.parse(cached);if(d.length>500)return d}catch(e){}}$('notice').textContent='در حال دریافت متن دقیق آیات جزء سی... لطفاً چند لحظه صبر کن.';let urls=['https://api.alquran.cloud/v1/juz/30/quran-uthmani','https://api.alquran.cloud/v1/juz/30/quran-simple'];let lastErr;for(const url of urls){try{let r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);let j=await r.json();let arr=j?.data?.ayahs;if(!Array.isArray(arr)||arr.length<500)throw Error('داده ناقص');let out=arr.map(a=>({s:a.surah.number,n:a.numberInSurah,t:a.text})).filter(a=>a.s>=78&&a.s<=114);if(out.length<500)throw Error('آیات کامل دریافت نشد');try{localStorage.setItem('juz30_ayah_data',JSON.stringify(out))}catch(e){}return out}catch(e){lastErr=e}}throw lastErr||Error('اتصال برقرار نشد')}
+function buildIndex(){bySurah={};allAyahs.forEach(a=>(bySurah[a.s]??=[]).push(a));Object.values(bySurah).forEach(a=>a.sort((x,y)=>x.n-y.n));}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function makeQuestions(idx){
+  const verses=bySurah[idx+78];
+  if(!verses||!verses.length)throw Error('متن این سوره دریافت نشده است.');
+  const pool=allAyahs.filter(a=>a.t&&a.t.trim());
+  const wordPool=[...new Set(pool.flatMap(a=>a.t.split(/\s+/)).filter(w=>w.length>1))];
+  const verseTexts=[...new Set(pool.map(a=>a.t))];
+  const candidates={base:[],before:[],after:[]};
+  const make=(type,prompt,answer,wrong,typeKey)=>({type,prompt,answer,wrong,typeKey});
+  verses.forEach((v,ix)=>{
+    const words=v.t.split(/\s+/).filter(Boolean);
+    if(words.length>=2){
+      const wi=Math.min(words.length-1,Math.floor(words.length/2));
+      const missing=words[wi];
+      const masked=words.map((w,j)=>j===wi?'ــــــــــ':w).join(' ');
+      candidates.base.push(make('جای خالی',`کلمه حذف‌شده از آیه ${fmt(v.n)} را پیدا کن:<br>${masked}`,missing,wordPool,`blank-${v.n}`));
+      const cut=Math.max(1,Math.ceil(words.length/2));
+      const prefix=words.slice(0,cut).join(' '),suffix=words.slice(cut).join(' ');
+      if(suffix) candidates.base.push(make('ادامه آیه',`ادامه درست آیه ${fmt(v.n)} کدام است؟<br>${prefix}`,suffix,
+        pool.map(a=>a.t.split(/\s+/).slice(-Math.max(1,words.length-cut)).join(' ')),`continue-${v.n}`));
+    }
+    if(ix>0){
+      const target=verses[ix-1];
+      candidates.before.push(make('آیه قبل',`کدام آیه بلافاصله پیش از آیه ${fmt(v.n)} سوره ${names[idx]} قرار دارد؟<br>${v.t}`,target.t,verseTexts,`before-${v.n}`));
+    }
+    if(ix<verses.length-1){
+      const target=verses[ix+1];
+      candidates.after.push(make('آیه بعد',`کدام آیه بلافاصله پس از آیه ${fmt(v.n)} سوره ${names[idx]} می‌آید؟<br>${v.t}`,target.t,verseTexts,`after-${v.n}`));
+    }
+  });
+  // یک پرسش پایه برای تک‌تک آیات، با تناوب جای‌خالی و ادامه آیه
+  const selected=[];
+  verses.forEach((v,ix)=>{
+    const preferred=candidates.base.find(q=>q.typeKey===((ix%2===0)?`blank-${v.n}`:`continue-${v.n}`));
+    const alternate=candidates.base.find(q=>q.typeKey===((ix%2===0)?`continue-${v.n}`:`blank-${v.n}`));
+    if(preferred)selected.push(preferred);else if(alternate)selected.push(alternate);
+  });
+  // چهار پرسش افزوده و معتبر: دو پرسش آیه قبل و دو پرسش آیه بعد؛ هرگز پیش از آیه ۱ سؤال ساخته نمی‌شود.
+  const extras=[...shuffle(candidates.before).slice(0,2),...shuffle(candidates.after).slice(0,2)];
+  if(extras.length<4)throw Error('برای این سوره پرسش‌های ترتیبی کافی ساخته نشد.');
+  selected.push(...extras);
+  const used=new Set();
+  const finalized=selected.map(q=>{
+    const wrong=[];
+    for(const x of shuffle(q.wrong)){
+      const t=String(x||'').trim();
+      if(t&&t!==q.answer&&!wrong.includes(t))wrong.push(t);
+      if(wrong.length===3)break;
+    }
+    if(wrong.length<3){
+      for(const x of shuffle(q.type==='جای خالی'?wordPool:verseTexts)){
+        const t=String(x||'').trim();
+        if(t&&t!==q.answer&&!wrong.includes(t))wrong.push(t);
+        if(wrong.length===3)break;
+      }
+    }
+    const key=q.typeKey;
+    if(used.has(key)||wrong.length<3) return null;
+    used.add(key);
+    return {...q,opts:shuffle([q.answer,...wrong])};
+  }).filter(Boolean);
+  if(finalized.length!==verses.length+4)throw Error('ساخت پرسش‌های یکتا کامل نشد؛ لطفاً متن آیات را دوباره بارگذاری کن.');
+  return shuffle(finalized);
+}
+function openSurah(i){if(!allAyahs.length){alert('متن آیات هنوز بارگذاری نشده است.');return}current=i;questions=makeQuestions(i);qi=0;score=0;show('quiz');$('qTitle').textContent='سوره '+names[i];$('qScore').textContent='امتیاز این سوره: ۰';renderQuestion()}
+function renderQuestion(){locked=false;let q=questions[qi];$('qCounter').textContent=`پرسش ${fmt(qi+1)} از ${fmt(questions.length)} · این سوره ${fmt(bySurah[current+78].length)} آیه دارد`;$('qBar').style.width=(qi/questions.length*100)+'%';$('qType').textContent='نوع پرسش: '+q.type;$('prompt').innerHTML=q.prompt;$('feedback').textContent='';$('options').innerHTML='';q.opts.forEach(opt=>{let b=document.createElement('button');b.className='opt';b.textContent=opt;b.onclick=()=>answer(b,opt,q);$('options').appendChild(b)})}
+function answer(btn,opt,q){if(locked)return;if(opt===q.answer){locked=true;btn.classList.add('correct');score+=10;$('qScore').textContent='امتیاز این سوره: '+fmt(score);$('feedback').textContent='🌟 آفرین! پاسخ درست است.';[...$('options').children].forEach(b=>b.disabled=true);setTimeout(()=>{qi++;if(qi>=questions.length)complete();else renderQuestion()},850)}else{btn.classList.add('wrong');$('feedback').textContent='🌱 یک بار دیگر تلاش کن؛ هنوز فرصت داری.';setTimeout(()=>btn.classList.remove('wrong'),650)}}
+function rain(){for(let i=0;i<45;i++){let f=document.createElement('div');f.className='flower';f.textContent=['🌸','🌺','🌼','🌷','💮','✨'][Math.floor(Math.random()*6)];f.style.left=Math.random()*100+'vw';f.style.animationDelay=Math.random()*1.8+'s';document.body.appendChild(f);setTimeout(()=>f.remove(),5500)}}
+let returnHomeTimer=null;
+function complete(){
+  state.done[current]=true;
+  state.scores[current]=Math.max(Number(state.scores[current]||0),score);
+  save();
+  $('finishText').textContent=`${student} عزیز، سوره ${names[current]} را کامل کردی!`;
+  $('finishScore').textContent='امتیاز این سوره: '+fmt(score)+' از '+fmt(questions.length*10);
+  show('finish');
+  rain();
+  if(returnHomeTimer)clearTimeout(returnHomeTimer);
+  returnHomeTimer=setTimeout(()=>{show('home');renderHome();returnHomeTimer=null},5200);
+}
+function report(){let rows=names.map((n,i)=>`<tr><td>${fmt(i+1)}</td><td>${n}</td><td>${state.done[i]?'تکمیل‌شده':'باقی‌مانده'}</td><td>${fmt(state.scores[i]||0)}</td></tr>`).join('');$('reportRows').innerHTML=rows;let done=Object.keys(state.done).filter(k=>state.done[k]).length;$('reportStudent').textContent='نام دانش‌آموز: '+student;$('reportSummary').textContent=`سوره‌های تکمیل‌شده: ${fmt(done)} از ۳۷ | امتیاز کل: ${fmt(totalScore())} | پیشرفت: ${fmt(Math.round(done/37*100))}٪`;show('report')}
+$('start').onclick=async()=>{let f=$('first').value.trim(),l=$('last').value.trim();if(!f||!l){alert('لطفاً نام و نام خانوادگی را وارد کن.');return}student=f+' '+l;state.name=student;save();show('home');renderHome();try{allAyahs=await getData();buildIndex();$('notice').textContent='✅ متن آیات دریافت و روی این دستگاه ذخیره شد. اکنون می‌توانی سوره‌ها را باز کنی.'}catch(e){$('notice').innerHTML='⚠️ دریافت متن آیات ممکن نشد؛ صفحه بازی سالم است اما برای ساخت پرسش‌های دقیق باید اینترنت وصل باشد. پس از اتصال، صفحه را دوباره باز کن و دکمه تلاش دوباره را بزن. <button class="btn" id="retry">تلاش دوباره</button>';setTimeout(()=>{let r=$('retry');if(r)r.onclick=async()=>{try{allAyahs=await getData();buildIndex();$('notice').textContent='✅ آیات بارگذاری شد.'}catch(err){alert('هنوز اتصال برقرار نیست.')}}},0)}};
+$('back').onclick=()=>{show('home');renderHome()};$('finishHome').onclick=()=>{if(returnHomeTimer)clearTimeout(returnHomeTimer);returnHomeTimer=null;show('home');renderHome()};$('showReport').onclick=report;$('reportHome').onclick=()=>{show('home');renderHome()};
+loadState();if(state.name){$('first').value=state.name.split(' ')[0]||'';$('last').value=state.name.split(' ').slice(1).join(' ')||''}
+</script></body></html>
